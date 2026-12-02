@@ -15,8 +15,8 @@ Lai **palaistu** manu programmu:
 - Atver projekta mapi VS Code.
 - Atver programmas galveno failu.
 - Palaid programmu ar VS Code palaišanas pogu.
-Programmas formula ir rezultats = (speks ** 2) * veiksme % limenis
-Darba vide ir iekārtota IDE Visual Studio Code
+- Programmas formula ir rezultats = (speks ** 2) * veiksme % limenis
+- Darba vide ir iekārtota IDE Visual Studio Code
 
 ## Licence
 
